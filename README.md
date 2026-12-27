@@ -32,6 +32,9 @@ https://raw.githubusercontent.com/nvme-hoy/adguard-blocklist/main/compiled-block
 - uBlock filters - Badware risks: https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt
 - AdGuard DNS Popup Hosts filter: https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt
 - NoCoin Filter List: https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt
+- Spam404: https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt
+- Stalkerware Indicators: https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts
+- Frogeye First-Party Trackers: https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt
 
 To add or remove a source, edit `SOURCES` in `compile_blocklist.py`;
 the next scheduled compile picks it up.
